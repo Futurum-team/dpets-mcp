@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ua.com.dpets/store",
+  "title": "Dpets — pet food store (Ukraine)",
+  "description": "Ukrainian pet store dpets.com.ua: pick cat and dog food, daily portion, cart, Nova Poshta delivery.",
+  "repository": {
+    "url": "https://github.com/Futurum-team/dpets-mcp",
+    "source": "github"
+  },
+  "version": "1.0.1",
+  "websiteUrl": "https://dpets.com.ua/ai-assistant",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.dpets.com.ua"
+    }
+  ]
+}
