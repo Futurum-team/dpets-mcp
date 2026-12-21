@@ -1,5 +1,7 @@
 # Dpets MCP — Ukrainian pet store for AI assistants
 
+[![Dpets — pet food store (Ukraine) MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/ua.com.dpets/store/badges/score.svg)](https://glama.ai/mcp/connectors/ua.com.dpets/store)
+
 [English](#english) · [Українська](#українська)
 
 **Server URL:** `https://mcp.dpets.com.ua` · Streamable HTTP · OAuth 2.1 (optional sign-in)

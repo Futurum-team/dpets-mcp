@@ -7,12 +7,28 @@
     "url": "https://github.com/Futurum-team/dpets-mcp",
     "source": "github"
   },
-  "version": "1.0.1",
+  "version": "1.0.2",
   "websiteUrl": "https://dpets.com.ua/ai-assistant",
   "remotes": [
     {
       "type": "streamable-http",
       "url": "https://mcp.dpets.com.ua"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://dpets.com.ua/android-chrome-512x512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://dpets.com.ua/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
     }
   ]
 }
