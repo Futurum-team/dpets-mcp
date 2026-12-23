@@ -1,0 +1,23 @@
+{
+  "name": "dpets",
+  "description": "Ukrainian pet store dpets.com.ua: pick cat and dog food, daily portion, in-stock prices, cart link, Nova Poshta delivery. Optional sign-in for bonuses, orders and food refill reminders.",
+  "version": "1.0.2",
+  "author": {
+    "name": "Dpets (PIVELLA LLC)",
+    "email": "marketing@dpets.com.ua"
+  },
+  "homepage": "https://dpets.com.ua/ai-assistant",
+  "repository": "https://github.com/Futurum-team/dpets-mcp",
+  "license": "MIT",
+  "keywords": [
+    "pet food",
+    "pet store",
+    "cats",
+    "dogs",
+    "shopping",
+    "ukraine",
+    "mcp"
+  ],
+  "logo": "assets/logo.svg",
+  "mcpServers": "mcp.json"
+}
